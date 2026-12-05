@@ -2,7 +2,7 @@
 
 B.Tech graduate in Artificial Intelligence and Data Science (2026), building a career in Python backend development and data engineering.
 
-**Seeking:** full-time entry-level Python Developer, Backend Developer, Data Engineer Trainee and ETL Developer roles in Chennai.
+**Seeking:** full-time Python Developer, Backend Developer, Data Engineer and ETL Developer roles in Chennai.
 
 ## Foundations
 
@@ -19,7 +19,7 @@ Python, object-oriented programming, SQL, MySQL, Oracle, Git and GitHub.
 - Verification: 33 behaviour tests passed against PostgreSQL, including competing orders and concurrent request replays. [Verified run](https://github.com/Hariprasath726/retailops/actions/runs/47541301009).
 - Includes setup instructions, synthetic sample data, architecture notes and a learning walkthrough.
 
-This is an AI-assisted learning project. I am working through the implementation and extending it; it is separate from employment experience and uses synthetic data.
+This portfolio project uses synthetic data. I am extending the implementation and documenting its behaviour.
 
 ## Academic work
 
